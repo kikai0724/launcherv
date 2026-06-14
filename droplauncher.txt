@@ -1,0 +1,1 @@
+{ "Lastversion": "0.0.10", "icon": "https://i.imgur.com/BlTvkMc.png" , "image": "https://i.imgur.com/6ayl4nx.png" }
